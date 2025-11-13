@@ -1,0 +1,11 @@
+{
+	"authors": [
+		"matthew Dilks"
+	],
+	"copyright": "Copyright © 2025, matthew Dilks",
+	"dependencies": {
+	},
+	"description": "a compiler for my language called gamble",
+	"license": "Unlicense",
+	"name": "compiler"
+}
