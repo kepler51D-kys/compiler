@@ -6,10 +6,10 @@ struct test {
 
     public i32 funcTest(i32 mult) {
         return test * mult;
-    };
+    }
     public u8 retChar() {
         return 5;
-    };
+    }
 }
 /* test test
 test test

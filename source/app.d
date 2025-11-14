@@ -79,10 +79,10 @@ void main()
         .map!(t => t.strip())
         .filter!(t => t.length > 0)
         .array;
-    for (int i = 0; i < tokens.length; i++)
-    {
-        writeln(tokens[i] ~ " ");
-    }
+    // for (int i = 0; i < tokens.length; i++)
+    // {
+    //     writeln(tokens[i] ~ " ");
+    // }
 
     Structure[] structures;
     for (int i = 0; i < tokens.length; i++)
@@ -124,13 +124,34 @@ void main()
                                 newstruct.privateAttr ~= newvar;
                             }
                         }
-                        else if (tokens[i + 3] == "=")
-                        {
-                            // compile expression, making sure it only contains constants
-                        }
+                        // else if (tokens[i + 3] == "=")
+                        // {
+                        //     // compile expression, making sure it only contains constants
+                        // }
                     }
                 }
             }
+            structures ~= newstruct;
+        }
+    }
+    for (int i = 0; i < structures.length; i++)
+    {
+        writeln(structures[i].name);
+        for (int j = 0; j < structures[i].publicAttr.length; j++)
+        {
+            writeln(structures[i].publicAttr[j].name);
+        }
+        for (int j = 0; j < structures[i].privateAttr.length; j++)
+        {
+            writeln(structures[i].privateAttr[j].name);
+        }
+        for (int j = 0; j < structures[i].publicMethod.length; j++)
+        {
+            writeln(structures[i].publicMethod[j].name);
+        }
+        for (int j = 0; j < structures[i].privateMethod.length; j++)
+        {
+            writeln(structures[i].privateMethod[j].name);
         }
     }
 }
